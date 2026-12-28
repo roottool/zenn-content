@@ -31,7 +31,7 @@
 	"devDependencies": {
 		"@textlint-ja/textlint-rule-preset-ai-writing": "1.7.2",
 		"markdownlint-cli2": "0.25.0",
-		"npm-run-all2": "9.0.4",
+		"npm-run-all2": "9.1.0",
 		"prettier": "3.10.3",
 		"textlint": "15.8.0",
 		"textlint-filter-rule-allowlist": "4.0.0",
